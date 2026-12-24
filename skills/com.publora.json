@@ -1,0 +1,8 @@
+{
+  "skillId": "com.publora",
+  "date": "2026-12-24",
+  "source": {
+    "url": "https://github.com/publora/skills.git",
+    "path": "skills/*"
+  }
+}

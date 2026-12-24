@@ -1,0 +1,12 @@
+{
+  "serverId": "com.publora/mcp-server",
+  "date": "2026-12-24",
+  "version": "1.2.0",
+  "selfPublished": true,
+  "config": {
+    "type": "streamable-http",
+    "url": "https://mcp.publora.com/mcp",
+    "serverKey": "publora",
+    "notes": "Sign in to your Publora account through OAuth when the client first connects. Clients without OAuth can send the header Authorization: Bearer PUBLORA_API_KEY, with a key from app.publora.com/dashboard/api. The free Starter plan works; posting to X needs a paid plan."
+  }
+}
